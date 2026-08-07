@@ -76,4 +76,6 @@ Movie_Genre_Classification/
 
 ## 👨‍💻 Author
 
+Gun Atul Ranka
+
 CodSoft Machine Learning Internship
